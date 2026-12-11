@@ -1,0 +1,61 @@
+{
+  "TaskName": "unknown",
+  "SamplingFrequency": 30.303,
+  "NIRSChannelCount": 360,
+  "NIRSSourceOptodeCount": 120,
+  "NIRSDetectorOptodeCount": 120,
+  "RecordingDuration": 130.218,
+  "RecordingType": "continuous",
+  "Manufacturer": "Shimadzu",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        780.0,
+        805.0,
+        830.0
+      ],
+      "Confidence": "paper",
+      "Source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13086250/fullTextXML (Materials and Methods > Functional NIRS signal acquisition)",
+      "Quote": "Hemodynamic signals were acquired using three wavelengths of light (780, 805, and 830 nm)",
+      "Note": "file header wavelength table (stated): 3 x 40 float64 per emitter, ranges [[776.0, 801.0, 825.0], [783.0, 810.0, 828.0]], medians [779.0, 807.0, 826.0]"
+    },
+    "sampling_frequency": {
+      "Value": 30.303,
+      "Confidence": "derived-from-data",
+      "Source": "per-record float64 time stamps in every .OMM (152 files)",
+      "Quote": "time stamps step 0.033 s (1/0.033 = 30.303 Hz)",
+      "Note": "paper: \"Signals were recorded at 30 Hz.\" (PMC13086250)"
+    },
+    "device": {
+      "Value": "Shimadzu LABNIRS",
+      "Confidence": "paper",
+      "Source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13086250/fullTextXML",
+      "Quote": "an 80-fiber multichannel, continuous-wave fNIRS system (LABNIRS, Shimadzu)"
+    },
+    "channel_kinds": {
+      "Value": "raw CW light intensity at 780/805/830 nm per Shimadzu channel (NIRSCWAMPLITUDE), unit not stated",
+      "Confidence": "stated",
+      "Source": "scripts/fnirs_bids/readers_shimadzu_omm.py (branch fnirs-facts-readers, commit b7bec7c); byte layout in a release file (.md)",
+      "Quote": "record = float64 time, 8 B mark, uint16 nch, nch x (uint16 unidentified + 3 uint16 intensities)",
+      "Note": "360 channels = 120 Shimadzu channels x 3 wavelengths; the small 4th value per channel is not written"
+    },
+    "layout": {
+      "Value": "big-endian; header strings + wavelength table, 0x20 fill to 11515545, then 978-B records",
+      "Confidence": "stated",
+      "Source": "a release file (.md)",
+      "Quote": "records (978 B): float64 time (s; 0.033 s steps), 8 bytes mark, uint16 nch (= 120), 120 x 4 uint16"
+    },
+    "path_length": {
+      "Value": {
+        "sd_distance_mm": null,
+        "dpf": null
+      },
+      "Confidence": "paper",
+      "Source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13086250/fullTextXML",
+      "Quote": "not stated in the extracted text",
+      "Note": "probe file (the probe .inf file named in the OMM header) (named in header) is not in the release"
+    }
+  },
+  "ManufacturersModelName": "LABNIRS",
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}
