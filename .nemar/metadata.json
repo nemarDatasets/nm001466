@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Listening to a consonant chord progression during live face-to-face gaze enhances neural activity in social systems",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing adults engaged in a dyadic music listening task. Two individuals sat face-to-face while listening to musical stimuli with a structured, predictable consonant chord progression, to test effects on neural activity in social systems. The release is a BIDS-NIRS (SNIRF) conversion of the original Yale Dataverse deposit, comprising 152 recordings from 19 participants.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system (about 30.3 Hz sampling, nominal wavelengths 780/805/830 nm, 120 channels) while pairs of participants sat facing each other and listened to music. Vendor binary tables were converted to SNIRF as CW amplitude channels without filtering or resampling.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Watts, Dash": {
       "orcid": "0000-0002-7031-8511",
@@ -11,6 +16,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "music listening"
+    },
+    {
+      "term": "chord progression"
+    },
+    {
+      "term": "face-to-face gaze"
+    },
+    {
+      "term": "social neuroscience"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.60600/yu/yd0kxw",
@@ -47,43 +72,20 @@
       "award_number": "T32MH019961"
     }
   ],
-  "title": "Listening to a consonant chord progression during live face-to-face gaze enhances neural activity in social systems",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "1.75 GB (153 files)"
   ],
   "formats": [
+    ".html",
     ".json",
+    ".md",
     ".snirf",
     ".tsv"
-  ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing adults engaged in a dyadic music listening task. Two individuals sat face to face while listening to musical stimuli with a structured, predictable consonant chord progression. The data are a BIDS-NIRS (SNIRF) conversion of the public Yale Dataverse release and support analysis of neural activity in social systems during live gaze.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system at about 30.3 Hz, using nominal wavelengths of 780, 805 and 830 nm. Dyads sat face to face while listening to music. Raw vendor tables were converted to SNIRF 1.1 as CW amplitude channels without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "music listening"
-    },
-    {
-      "term": "face-to-face gaze"
-    },
-    {
-      "term": "social neuroscience"
-    },
-    {
-      "term": "chord progression"
-    }
   ],
   "source_hash": "e4b6fd256ffb91bb19faed25b6110bcf6dda5a24407927ce2beb7b03abd14f99"
 }
