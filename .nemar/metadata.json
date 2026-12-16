@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Listening to a consonant chord progression during live face-to-face gaze enhances neural activity in social systems",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing adults engaged in a dyadic music listening task. Two individuals sat face-to-face while listening to musical stimuli with a structured, predictable consonant chord progression, to test effects on neural activity in social systems. The release is a BIDS-NIRS (SNIRF) conversion of the original Yale Dataverse deposit, comprising 152 recordings from 19 participants.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system (about 30.3 Hz sampling, nominal wavelengths 780/805/830 nm, 120 channels) while pairs of participants sat facing each other and listened to music. Vendor binary tables were converted to SNIRF as CW amplitude channels without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from adults engaged in a dyadic music listening task. Two individuals sat face to face while listening to musical stimuli with a structured chord progression. It supports investigation of how consonant chord progressions combined with live face-to-face gaze affect neural activity in social brain systems. This copy is a BIDS-NIRS (SNIRF) conversion of the original public release.",
+  "methods_description": "fNIRS data were recorded with a Shimadzu LABNIRS continuous-wave system at about 30.3 Hz with 120 channels at nominal wavelengths of 780, 805 and 830 nm. Vendor table/OMM files were converted to SNIRF 1.1 as CW amplitude without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,13 +27,13 @@
       "term": "music listening"
     },
     {
-      "term": "chord progression"
-    },
-    {
       "term": "face-to-face gaze"
     },
     {
       "term": "social neuroscience"
+    },
+    {
+      "term": "chord progression"
     }
   ],
   "related_identifiers": [
@@ -85,7 +85,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "e4b6fd256ffb91bb19faed25b6110bcf6dda5a24407927ce2beb7b03abd14f99"
+  "source_hash": "b6c0b5cf0118cc9d6b531562e7474e500ba8c0ea5f3b592bd761187673d8f229"
 }
