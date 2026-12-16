@@ -95,14 +95,14 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 8 outlier recordings.
+- upstream source (10.60600/yu/yd0kxw, not bundled here) one-command fNIRS processing (`python upstream source (10.60600/yu/yd0kxw, not bundled here) --config upstream source (10.60600/yu/yd0kxw, not bundled here) see upstream source (10.60600/yu/yd0kxw, not bundled here)
+- upstream source (10.60600/yu/yd0kxw, not bundled here) unit check OK; channel layout CONSISTENT, 8 outlier recordings.
 
 ## Paper and verification
 
 - Paper: Dash A. Watts (first author) (2026). Listening to a Consonant Chord Progression during Live Face-to-Face Gaze Enhances Neural Activity in Social Systems. Journal of Neuroscience. https://doi.org/10.1523/jneurosci.1116-25.2026
 - Association with this dataset: confirmed (data statement: Yale Dataverse record with the paper's title; README describes the dyadic music listening data / deposit ReferencesAndLinks doi:10.60600/yu/yd0k [...]; N: 20 dyads (40 participants) / deposit 19 sub-* folders, 152 recordings (OMM exports hold both members of a dyad); task: consonant chord progression vs unstructured music with face / no-face gaze / deposit TaskName unknown; device: Shimadzu LABNIRS, 780/805/830 nm, 30 Hz, 20 emitters + 20 detectors and 29 channels per participant / deposit Shimadzu LABNIRS, 30.303 Hz, 780/805/830, [...]; authors: Watts D.A. et al., Hirsch lab (J Neurosci 2026) / deposit Authors: Watts, Dash).
-- Checked against this deposit at commit 2ef9b3ec0dea (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit 2ef9b3ec0dea (match in upstream source (10.60600/yu/yd0kxw, not bundled here) every fact with deposit value, paper value, verdict, quote and source/page in upstream source (10.60600/yu/yd0kxw, not bundled here)
 - Agrees (3): device.make (Shimadzu); device.wavelengths_nm (780, 805, 830); device.sampling_rate_hz (30).
 - Filled in from the paper (2): ManufacturersModelName = LABNIRS in *_nirs.json (152 files) (doi:10.1523/jneurosci.1116-25.2026, page 4, paragraph 44; note: 80-fiber system shared by the two members of a dyad); EthicsApprovals = in accordance with approved guidelines established by the Yale University Human Investigation Committee (HIC #1501015178 [...] in dataset_description.json (doi:10.1523/jneurosci.1116-25.2026, page 3, paragraph 23).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (9): placement.sd_distance_mm (30); placement.holder (cap in three sizes (60, 56.5 or 54.5 cm)); placement.regions (bilateral temporoparietal junction, inferior frontal gyrus, middle frontal gyrus); placement.digitized (yes); placement.digitizer (structure.io 3D scanner (Occipital) with FieldTrip); participants.age_mean (27.2); participants.age_sd (9.6); participants.age_unit (years); participants.population (adults).
