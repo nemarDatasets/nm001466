@@ -4,13 +4,17 @@
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Description": "Duration of the event; n/a because the Shimadzu OMM mark byte records onsets only",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Numeric mark byte recorded in the Shimadzu LABNIRS .OMM binary file (not a condition name). Run-level 2 x 2 experimental conditions (NoFaceMusic, FaceMusic, NoFaceScrambled, FaceScrambled) are not encoded in the .OMM files but can be recovered from SocialMusic_forDataverse.xlsx (https://dataverse.yale.edu/file.xhtml?fileId=41015, sheet 'NIRS data excel sheet') in the pinned Yale Dataverse release (doi:10.60600/yu/yd0kxw, version 1), where BIDS run-1..run-8 correspond chronologically to the 8 .OMM files per dyad.",
+    "Levels": {
+      "2": "Shimadzu OMM recording-start marker (0x02) at onset 0.0 s (152 events, once per run)",
+      "64": "Shimadzu OMM external trigger pulse (0x40) marking stimulus-block onsets within a run (576 events, 4 per run at ~5, 35, 65, and 95 s in 144 of 152 runs; absent in 8 runs)"
+    }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Stimulus amplitude stored in the SNIRF stim group (1.0 for all events)"
   }
 }
