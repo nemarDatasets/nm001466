@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Listening to a consonant chord progression during live face-to-face gaze enhances neural activity in social systems",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing adults engaged in a dyadic music listening task. Pairs of participants sat face to face while listening to musical stimuli with a structured, predictable chord progression. The recordings were acquired with a Shimadzu LABNIRS system and are provided in BIDS-NIRS (SNIRF) format. The study examines neural activity in social systems during live face-to-face gaze.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system (nominal wavelengths 780/805/830 nm, ~30.3 Hz sampling) from 19 participants in 152 recordings. Raw vendor tables were converted to SNIRF as CW amplitude channels without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a dyadic music listening task. Two individuals sat face-to-face and listened to musical stimuli with a structured, predictable chord progression. It examines whether live face-to-face gaze while listening to a consonant chord progression enhances neural activity in social systems. This copy is a BIDS-NIRS (SNIRF) conversion of the public Yale Dataverse release, covering 19 participants and 152 recordings.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system (about 30.3 Hz sampling, nominal wavelengths 780/805/830 nm) while pairs of participants sat opposite each other and listened to music. The vendor tables were converted to SNIRF as CW amplitude channels, without filtering, resampling or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -88,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3d20da1597e5ffa8f514d91c44ce79842a5aaee55724d8583d821c437170f9e1"
+  "source_hash": "e6f3d55e8c7a8ba3dbf9bbdd8e9dce4c3c4a6e828cb71842682a4f0551aa9927"
 }
