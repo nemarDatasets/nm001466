@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Listening to a consonant chord progression during live face-to-face gaze enhances neural activity in social systems",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a dyadic music listening task. Two individuals sat face-to-face and listened to musical stimuli with a structured, predictable chord progression. It examines whether live face-to-face gaze while listening to a consonant chord progression enhances neural activity in social systems. This copy is a BIDS-NIRS (SNIRF) conversion of the public Yale Dataverse release, covering 19 participants and 152 recordings.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system (about 30.3 Hz sampling, nominal wavelengths 780/805/830 nm) while pairs of participants sat opposite each other and listened to music. The vendor tables were converted to SNIRF as CW amplitude channels, without filtering, resampling or rescaling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from adult participants in a dyadic music listening task. Two individuals sat face to face and listened to musical stimuli with a structured, predictable chord progression. The recordings were acquired with a Shimadzu LABNIRS system and converted to BIDS-NIRS (SNIRF) from a public Yale Dataverse release. The study examines neural activity in social systems during live face-to-face gaze.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS device at about 30.3 Hz, using nominal wavelengths of 780, 805 and 830 nm. Pairs of participants sat across from each other while listening to music. Raw vendor tables were converted to SNIRF 1.1 CW amplitude channels without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,6 +21,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "hyperscanning"
+    },
+    {
       "term": "music listening"
     },
     {
@@ -31,9 +34,6 @@
     },
     {
       "term": "social neuroscience"
-    },
-    {
-      "term": "hyperscanning"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e6f3d55e8c7a8ba3dbf9bbdd8e9dce4c3c4a6e828cb71842682a4f0551aa9927"
+  "source_hash": "ab394eece1a2e372304b27e10c5730471331dec9b65bee356734d0d75d5d98d2"
 }
